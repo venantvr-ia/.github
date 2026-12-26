@@ -21,7 +21,10 @@ Ingénierie LLM, conformité réglementaire santé et SEO augmenté par intellig
 *Python / Flask* — Spider SEO avec Gemini : crawl intelligent multi-pages, génération automatique JSON-LD Schema.org, templates Jinja2, interface web Flask.
 
 [![Python.SEO](https://img.shields.io/badge/Python.SEO-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/venantvr-ia/Python.SEO) <sup>privé</sup>
-*Python / FastAPI* — Monorepo SEO : 5 sous-packages (scraper FastAPI/Crawl4AI, générateur Gemini, recherche StackExchange, reverse SEO, providers), authentification JWT/bcrypt.
+*Python / FastAPI* — Monorepo SEO/GEO (uv workspaces) : 9 services FastAPI + EventBus, scraper Crawl4AI, générateur Gemini/OVH, recherche StackExchange, reverse SEO, providers.
+
+[![vuejs.SEO](https://img.shields.io/badge/vuejs.SEO-42b883?style=for-the-badge&logo=vuedotjs&logoColor=white)](https://github.com/venantvr-ia/vuejs.SEO) <sup>privé</sup>
+*TypeScript / Vue 3* — Portage Vue 3 100 % client du monorepo `Python.SEO` : 9 modules SEO (génération d'articles, scraping, SERP, GA4, tracking, GEO, embeddings), IndexedDB, appels LLM depuis le navigateur.
 
 [![Python.SEO.Scraper](https://img.shields.io/badge/Python.SEO.Scraper-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/venantvr-ia/Python.SEO.Scraper) <sup>public</sup>
 *Python / FastAPI* — Micro-service de scraping haute performance : Crawl4AI, support PDF (PyMuPDF), pipeline d'extraction (BeautifulSoup + Trafilatura), queue Redis optionnelle.
@@ -31,9 +34,6 @@ Ingénierie LLM, conformité réglementaire santé et SEO augmenté par intellig
 
 [![Python.SEO.StackExchange](https://img.shields.io/badge/Python.SEO.StackExchange-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/venantvr-ia/Python.SEO.StackExchange) <sup>privé</sup>
 *Python / Flask* — Moteur de recherche multi-sources StackExchange avec FTS5 SQLite, traduction FR→EN via Gemini, rate limiting.
-
-[![vuejs.lighthouse.llm](https://img.shields.io/badge/vuejs.lighthouse.llm-42b883?style=for-the-badge&logo=vuedotjs&logoColor=white)](https://github.com/venantvr-ia/vuejs.lighthouse.llm) <sup>privé</sup>
-*Vue 3 / Tailwind* — Dashboard d'analyse Lighthouse augmentée par LLM : scoring détaillé, graphiques Chart.js, export PDF (jsPDF + html2canvas), serveur backend Node.js, store Pinia.
 
 ### Conformité et documentation
 
@@ -49,27 +49,36 @@ Ingénierie LLM, conformité réglementaire santé et SEO augmenté par intellig
 [![Doc.Pentest.ChatGPT](https://img.shields.io/badge/Doc.Pentest.ChatGPT-555555?style=for-the-badge&logo=markdown&logoColor=white)](https://github.com/venantvr-ia/Doc.Pentest.ChatGPT) <sup>privé</sup>
 *Markdown* — Points de contrôle pentest pour l'Agence du Numérique en Santé : mots de passe, sessions, CSRF, injections.
 
-### Expérimentation et archives
+### Expérimentation, event stores et archives
 
-[![Blockchain.Docs](https://img.shields.io/badge/Blockchain.Docs-555555?style=for-the-badge&logo=markdown&logoColor=white)](https://github.com/venantvr-ia/Blockchain.Docs) <sup>privé</sup>
-*Markdown* — Documentation blockchain : Ledger/BOLOS, consensus, smart contracts.
+[![Python.Blockchain.EventStore](https://img.shields.io/badge/Python.Blockchain.EventStore-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/venantvr-ia/Python.Blockchain.EventStore) <sup>public</sup>
+*Python / SQLite* — Journal d'événements append-only sur SQLite avec chaînage de hashs N-back, attestation par les pairs (Ed25519 + quorum) et horloge logique hybride (HLC).
 
 [![Python.Blockchain.ChatGPT](https://img.shields.io/badge/Python.Blockchain.ChatGPT-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/venantvr-ia/Python.Blockchain.ChatGPT) <sup>privé</sup>
-*Python* — Implémentation pédagogique d'une blockchain en Python.
+*Python* — Event store privé orienté compensation (*compensation-only*) : aucun événement modifié ni supprimé, corrections par événements compensateurs signés.
+
+[![Blockchain.Docs](https://img.shields.io/badge/Blockchain.Docs-555555?style=for-the-badge&logo=markdown&logoColor=white)](https://github.com/venantvr-ia/Blockchain.Docs) <sup>privé</sup>
+*Markdown* — Documentation blockchain : Ledger/BOLOS, consensus, smart contracts, portefeuilles matériels.
 
 [![Python.C.ChatGPT](https://img.shields.io/badge/Python.C.ChatGPT-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/venantvr-ia/Python.C.ChatGPT) <sup>privé</sup>
-*Python / C* — Interop Python/C : librairies partagées (.so), appels ctypes.
+*Python / C* — Interop Python/C : librairies partagées (.so), appels ctypes, optimisation de performance.
 
-[![Python.ChatGPT.Archive](https://img.shields.io/badge/Python.ChatGPT.Archive-555555?style=for-the-badge&logo=markdown&logoColor=white)](https://github.com/venantvr-ia/Python.ChatGPT.Archive) <sup>privé</sup>
- — Archives de conversations IA (exploration, prototypage).
+[![Python.ChatGPT.Archive](https://img.shields.io/badge/Python.ChatGPT.Archive-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/venantvr-ia/Python.ChatGPT.Archive) <sup>privé</sup>
+*Python* — Interface web pour convertir les exports ChatGPT (JSON) en fichiers Markdown structurés (pipeline de 11 étapes et viewer).
+
+[![20240827.ChatGPT.Archive](https://img.shields.io/badge/20240827.ChatGPT.Archive-555555?style=for-the-badge&logo=markdown&logoColor=white)](https://github.com/venantvr-ia/20240827.ChatGPT.Archive) <sup>privé</sup>
+*Markdown* — Archive de conversations ChatGPT exportées en Markdown (cybersécurité, pentesting, blockchain, cryptomonnaies).
+
+[![20260117.ChatGPT.Archive](https://img.shields.io/badge/20260117.ChatGPT.Archive-555555?style=for-the-badge&logo=markdown&logoColor=white)](https://github.com/venantvr-ia/20260117.ChatGPT.Archive) <sup>privé</sup>
+*Markdown* — Archive de 329 conversations ChatGPT exportées au format Markdown (droit, technologie, IPv6, blockchain, IA, web).
 
 ## Stack
 
-[![Stack](https://skillicons.dev/icons?i=python,tensorflow,pytorch,docker,elasticsearch,git,linux&theme=dark)](https://skillicons.dev)
+[![Stack](https://skillicons.dev/icons?i=python,ts,vue,rust,docker,git,linux&theme=dark)](https://skillicons.dev)
 
 ## Axes
 
 - **Ingénierie LLM** — Prompt engineering visuel (AXIOM), audit de conformité IA (AuditGuard), SEO génératif (GEO)
 - **Conformité santé** — HDS v2, PGSSI-S, RGPD, NIS 2, ISO 27001, EBIOS RM
-- **SEO augmenté** — Crawl intelligent, Schema.org, génération de contenu par Gemini, analyse Lighthouse
-- **Formation** — LangChain, DDD, cybersécurité, blockchain
+- **SEO augmenté** — Crawl intelligent, Schema.org, génération de contenu par Gemini, clients 100 % navigateur (`vuejs.SEO`)
+- **Event stores & formation** — Journaux append-only (HLC / Ed25519), LangChain, DDD, cybersécurité, blockchain
